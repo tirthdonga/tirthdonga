@@ -46,83 +46,108 @@ print(me.mission())
 
 | Area | Tools |
 |:---:|:---|
-| 📊 **BI & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) |
-| 🗄️ **Databases** | ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| 🐍 **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
+| 📊 **BI & Visualization** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) |
+| 🗄️ **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| 🐍 **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square) |
 | ⚙️ **Data Prep** | ![Power Query](https://img.shields.io/badge/Power_Query-742774?style=flat-square&logo=powerbi&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black) |
-| 🔧 **Other** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| 🔧 **Other** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 </div>
 
 ---
 
-## 🚀 Featured Dashboards
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏦 HDFC Bank Dashboard
-**Deposits vs Targets • Loan Portfolio • Branch Performance**
+### 🏦 HDFC Bank Performance Dashboard
+**Deposit targets • Loan portfolio • Branch transactions**
 
-Track banking KPIs across 3 pages with target vs actual analysis.
+3-page banking dashboard with KPIs, interactive filters and drill-down analysis.
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square)
 
-[📂 View Project](LINK) • [🖼️ Screenshots](LINK)
+[📂 View Project](https://tirthdonga.github.io/Portfolio/)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎬 Netflix Dashboard
-**Content trends, genres, ratings & growth**
+### 👥 Accenture HR & Workforce Analytics
+**Headcount • Attrition • Compensation • Performance • Promotions**
 
-5-page interactive report with custom design and navigation.
+5-page workforce report with interactive visuals and KPI reporting.
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square)
 
-[📂 View Project](LINK) • [🖼️ Screenshots](LINK)
+[📂 View Project](https://tirthdonga.github.io/Portfolio/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 Paint Sales Dashboard
-**Dealer sales • Marketing • Product cost**
+### 🛍️ Myntra Sales & Product Analysis
+**Orders • Net revenue • Brand performance • Order status**
 
-5-page sales analysis with a full star-schema data model.
+2-page e-commerce dashboard with KPI cards and interactive slicers.
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Star Schema](https://img.shields.io/badge/Star_Schema-2c5364?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-[📂 View Project](LINK) • [🖼️ Screenshots](LINK)
+[📂 View Project](https://tirthdonga.github.io/Portfolio/)
 
 </td>
 <td width="50%" valign="top">
 
-### 👥 Workforce Dashboard
-**HR overview • Attrition • Executive summary**
+### 🦠 Covid-19 Analysis
+**Cases • Recoveries • Mortality**
 
-5-page HR analytics report for leadership decisions.
+Cleaned data with Pandas and NumPy; Seaborn charts show infection waves and recovery trends.
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![HR Analytics](https://img.shields.io/badge/HR_Analytics-2c5364?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square)
 
-[📂 View Project](LINK) • [🖼️ Screenshots](LINK)
+[📂 View Project](https://tirthdonga.github.io/Portfolio/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 Stock Analysis
+**Moving averages • Daily returns • Volatility**
+
+Compared price movements and trends across stocks with Seaborn visuals.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square)
+
+[📂 View Project](https://tirthdonga.github.io/Portfolio/)
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 Library Management System
+**Inventory • Members • Issue/return**
+
+Relational MySQL database with queries for availability, overdue returns and borrowing history.
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+[📂 View Project](https://tirthdonga.github.io/Portfolio/)
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 🎓 Student Performance Dashboard
-**Scores • Attendance • Behavior** — academic analysis with 4 linked tables.
+### 🧾 Customer-Sales Analysis
+**Top products • Buying patterns • Revenue trends**
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-[📂 View Project](LINK)
+Excel PivotTables, formulas and charts for business-focused insights.
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+[📂 View Project](https://tirthdonga.github.io/Portfolio/)
 
 </td>
 </tr>
