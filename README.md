@@ -127,9 +127,11 @@ Power BI academic performance dashboard.
 <td width="50%" valign="top">
 
 ### 📦 Amazon Delivery Analysis
-**Delivery analysis project**
+**Excel • SQL • Python**
 
-See the repository for details.
+Delivery data analysis using Excel, SQL and Python.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 [📂 View Project](https://github.com/tirthdonga/Amazon_Delivery_Analysis)
 
