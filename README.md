@@ -69,7 +69,7 @@ print(me.mission())
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square)
 
-[📂 View Project](https://tirthdonga.github.io/Portfolio/)
+[📂 View Project](https://github.com/tirthdonga/HDFC-Bank-Analysis)
 
 </td>
 <td width="50%" valign="top">
@@ -81,7 +81,7 @@ print(me.mission())
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square)
 
-[📂 View Project](https://tirthdonga.github.io/Portfolio/)
+[📂 View Project](https://github.com/tirthdonga/Workplce-Accenture-Analysis)
 
 </td>
 </tr>
@@ -95,9 +95,47 @@ print(me.mission())
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-[📂 View Project](https://tirthdonga.github.io/Portfolio/)
+[📂 View Project](https://github.com/tirthdonga/Myntra_Sales_Analysis)
 
 </td>
+<td width="50%" valign="top">
+
+### 🎨 Asian Paints Sales Analysis
+**Dealer sales • Marketing • Product cost**
+
+5-page Power BI sales dashboard with a star-schema data model.
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square)
+
+[📂 View Project](https://github.com/tirthdonga/Asian-Paints-Analysis)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Student Performance Analysis
+**Scores • Attendance • Behavior**
+
+Power BI academic performance dashboard.
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-2c5364?style=flat-square)
+
+[📂 View Project](https://github.com/tirthdonga/Student-Performance-Analysis)
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 Amazon Delivery Analysis
+**Delivery analysis project**
+
+See the repository for details.
+
+[📂 View Project](https://github.com/tirthdonga/Amazon_Delivery_Analysis)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🦠 Covid-19 Analysis
@@ -107,11 +145,9 @@ Cleaned data with Pandas and NumPy; Seaborn charts show infection waves and reco
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square)
 
-[📂 View Project](https://tirthdonga.github.io/Portfolio/)
+[📂 View Project](https://github.com/tirthdonga/Covid_19_Analysis_Python-)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📈 Stock Analysis
@@ -121,7 +157,21 @@ Compared price movements and trends across stocks with Seaborn visuals.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=flat-square)
 
-[📂 View Project](https://tirthdonga.github.io/Portfolio/)
+[📂 View Project](https://github.com/tirthdonga/Stock_Analysis_Python)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 Customer-Sales Analysis
+**Top products • Buying patterns • Revenue trends**
+
+Excel PivotTables, formulas and charts for business-focused insights.
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+[📂 View Project](https://github.com/tirthdonga/Customer_Sales_Analysis)
 
 </td>
 <td width="50%" valign="top">
@@ -132,20 +182,6 @@ Compared price movements and trends across stocks with Seaborn visuals.
 Relational MySQL database with queries for availability, overdue returns and borrowing history.
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-[📂 View Project](https://tirthdonga.github.io/Portfolio/)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🧾 Customer-Sales Analysis
-**Top products • Buying patterns • Revenue trends**
-
-Excel PivotTables, formulas and charts for business-focused insights.
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 [📂 View Project](https://tirthdonga.github.io/Portfolio/)
 
