@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=YOUR%20NAME&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Python&descSize=20&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tirth%20Donga&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Python&descSize=20&descAlignY=60" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F2C811&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+decisions;Building+dashboards+people+actually+use;DAX+%7C+SQL+%7C+Python+%7C+Storytelling" alt="Typing SVG" />
@@ -9,12 +9,11 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=2c5364&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&color=203a43&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=tirthdonga&label=Profile+Views&color=2c5364&style=for-the-badge)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINK)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-F2C811?style=for-the-badge&logo=googlechrome&logoColor=black)](https://your-portfolio-link)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tirth-donga-88ba383a4/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tirth2318@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-F2C811?style=for-the-badge&logo=googlechrome&logoColor=black)](https://tirthdonga.github.io/Portfolio/)
 
 </div>
 
@@ -25,8 +24,8 @@
 ```python
 class DataAnalyst:
     def __init__(self):
-        self.name     = "YOUR NAME"
-        self.location = "Ahmedabad, India"
+        self.name     = "Tirth Donga"
+        self.location = "Surat, Gujarat, India"
         self.role     = "Data Analyst"
         self.tools    = ["Power BI", "DAX", "SQL", "Excel", "Python"]
         self.focus    = "Business dashboards & data storytelling"
@@ -157,8 +156,8 @@ flowchart LR
 
 ### 📬 Let's work together
 
-[![Email Me](https://img.shields.io/badge/Email_Me-F2C811?style=for-the-badge&logo=gmail&logoColor=black)](mailto:your.email@example.com)
-[![Connect](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINK)
+[![Email Me](https://img.shields.io/badge/Email_Me-F2C811?style=for-the-badge&logo=gmail&logoColor=black)](mailto:tirth2318@gmail.com)
+[![Connect](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tirth-donga-88ba383a4/)
 
 *"Without data you're just another person with an opinion."*
 
